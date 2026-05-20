@@ -1,13 +1,13 @@
 package reportes;
 
-public class ReportFactory{
-	public static Reporte crearProducto(String tipo) {
+public class ReporteFactory {
+    public static Reporte crearReporte(String tipo) {
         switch (tipo.toLowerCase()) {
-            case "HTML":
+            case "html":
                 return new ReporteHTML();
-            case "Excel":
+            case "excel":
                 return new ReporteExcel();
-            case "PDF":
+            case "pdf":
                 return new ReportePDF();
             default:
                 throw new IllegalArgumentException("Tipo desconocido: " + tipo);

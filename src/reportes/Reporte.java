@@ -1,7 +1,7 @@
 package reportes;
 
 public interface Reporte {
-    String generarContenido();
-    void imprimir();
+    public String generarContenido();
+    public void imprimir();
 }
 

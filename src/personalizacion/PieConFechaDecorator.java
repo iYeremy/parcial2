@@ -3,17 +3,17 @@ package personalizacion;
 import reportes.Reporte;
 
 public class PieConFechaDecorator extends ReporteDecorador {
-    
-	public PieConFechaDecorator(Reporte reporte) {
-		super(reporte); 
-	}
+    public PieConFechaDecorator(Reporte reporte) {
+        super(reporte);
+    }
 
-	@Override
-	public void generarContenido(String contenido){
-		return reporte.generarContenido(contenido) + " -Este reporte tiene pie de pagina con fecha.";
-	}
-	
+    @Override
+    public String generarContenido() {
+        return reporte.generarContenido() + " + Pie de página con fecha";
+    }
+
+    @Override
+    public void imprimir() {
+        System.out.println(generarContenido());
+    }
 }
-
-
-
